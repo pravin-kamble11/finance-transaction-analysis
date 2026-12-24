@@ -91,7 +91,7 @@ The dashboard consists of two pages:
 2. Install the required Python libraries:
 
 ```bash
-pip install -r requirements.txt
+[pip install -r requirements.txt](https://github.com/pravin-kamble11/finance-transaction-analysis/blob/main/requirements.txt)
 ```
 
 3. Configure your MySQL database connection using environment variables.
