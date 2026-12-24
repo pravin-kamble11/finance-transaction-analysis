@@ -83,7 +83,33 @@ The dashboard consists of two pages:
 - Interactive filters and slicers
 - Detailed transaction exploration
 
+## Repository Structure
 
+```text
+finance-transaction-analysis/
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── notebooks/
+│   └── finance_transaction_analysis.ipynb
+│
+├── sql/
+│   └── finance_analysis.sql
+│
+├── powerbi/
+│   └── finance_analysis_dashboard.pbix
+│
+├── images/
+│   ├── overview_analysis.png
+│   └── transactions.png
+│
+├── README.md
+├── requirements.txt
+├── .gitignore
+└── .env.example
+```
 
 ## How to Run This Project
 
@@ -91,7 +117,7 @@ The dashboard consists of two pages:
 2. Install the required Python libraries:
 
 ```bash
-[pip install -r requirements.txt](https://github.com/pravin-kamble11/finance-transaction-analysis/blob/main/requirements.txt)
+pip install -r requirements.txt
 ```
 
 3. Configure your MySQL database connection using environment variables.
@@ -103,3 +129,5 @@ The dashboard consists of two pages:
 ## Project Objective
 
 The objective of this project is to demonstrate practical skills in data cleaning, exploratory data analysis, SQL querying, and business intelligence reporting using financial transaction data.
+
+
