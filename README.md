@@ -83,33 +83,7 @@ The dashboard consists of two pages:
 - Interactive filters and slicers
 - Detailed transaction exploration
 
-## Repository Structure
 
-```text
-finance-transaction-analysis/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── notebooks/
-│   └── finance_transaction_analysis.ipynb
-│
-├── sql/
-│   └── finance_analysis.sql
-│
-├── powerbi/
-│   └── finance_analysis_dashboard.pbix
-│
-├── images/
-│   ├── overview_analysis.png
-│   └── transactions.png
-│
-├── README.md
-├── requirements.txt
-├── .gitignore
-└── .env.example
-```
 
 ## How to Run This Project
 
